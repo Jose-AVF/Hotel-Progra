@@ -26,6 +26,46 @@
             </nav>
         </header>
         <main>
+            <div class=" Login">
+                <h2 class="hotel-title">
+                Hotel <span>Playa Blanca</span>
+            </h2>
+
+            <p class="text-center text-muted">
+                Acceso administrativo
+            </p>
+
+            <form id="formLogin" novalidate>
+                <!--ingreso de usuario-->
+                <label for="usuario" class="semibold mt-3">Usuario</label>
+                <div class="input-group mb-3">
+                    <span class="input-group-text">
+                        <i class="bi bi-person-fill"></i>
+                    </span>
+                    <input type="text" id="usuario" class="form-control" placeholder="Ingrese el usuario" required>
+                </div>
+                <!--contraseña-->
+                <label for="clave" class="fw semibold">Contraseña</label>
+                <div class="input-group mb-3">
+                    <span class="input-group-text">
+                        <i class="bi bi-lock-fill"></i>
+                    </span>
+                    <input type="password" id="clave" class="form-control" placeholder="Ingrese la contraseña" >
+                </div>
+                <!--notificacion de error-->
+                <div id="error" class="d-none text-center mb-2" role="alert" aria-live="polite">
+                </div>
+                <!--Boton de inicio-->
+                <button id="btnLogin" type="submit" class="btn btn-login w-100 mt-2">
+                    <i class="bi bi-door-open-fill"></i>
+                    Ingresar
+                </button>
+                <button id="btnCancelar" type="button" class="btn btn-cancelar w-100 mt-2">
+                    <i class="bi bi-x-circle-fill"></i>
+                    Cancelar
+            </form>
+            </div>
+
             <div class="degradadoImagen">
                 <!--Simplemente una imagen del hotel que va abajo del header con un degradado-->
                 <img src="../img/fotos-hotel/Hotel.jpg" alt="Foto Hotel">
@@ -207,7 +247,6 @@
                             </div>
                         </div>
             </section>
-
         </main>
         <footer>
             <section id="contact">
@@ -253,3 +292,11 @@
     <script src="https://code.jquery.com/jquery-4.1.0.min.js"></script>
     <script src="../js/index.js"></script>
 </html>
+
+<!--Código que dejo acá por si acaso-->
+
+<!--
+    autocomplete="current-password" required
+-->
+
+<!--Fin de código por si acaso-->
