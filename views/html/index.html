@@ -17,7 +17,7 @@
                 <!--Links a las otras páginas del sitio web, así como para ir a ciertas secciónes de la página de inicio-->
                 <img src="../img/Logo_Hotel.png" alt="Logo Hotel Playa Blanca" width="300">
                 <div class="links">
-                    <a href="../html/dashboard.html">Login</a>
+                    <a href="#formLogin" id="abrirLogin">Login</a>
                     <a href="../html/habitaciones.html">Habitaciones</a>
                     <a href="../html/form.html">Reservación</a>
                     <a href="#Zonas-Recreativas">Servicios</a>
@@ -26,45 +26,51 @@
             </nav>
         </header>
         <main>
-            <div class=" Login">
-                <h2 class="hotel-title">
-                Hotel <span>Playa Blanca</span>
-            </h2>
-
-            <p class="text-center text-muted">
-                Acceso administrativo
-            </p>
-
-            <form id="formLogin" novalidate>
-                <!--ingreso de usuario-->
-                <label for="usuario" class="semibold mt-3">Usuario</label>
-                <div class="input-group mb-3">
-                    <span class="input-group-text">
-                        <i class="bi bi-person-fill"></i>
-                    </span>
-                    <input type="text" id="usuario" class="form-control" placeholder="Ingrese el usuario" required>
-                </div>
-                <!--contraseña-->
-                <label for="clave" class="fw semibold">Contraseña</label>
-                <div class="input-group mb-3">
-                    <span class="input-group-text">
-                        <i class="bi bi-lock-fill"></i>
-                    </span>
-                    <input type="password" id="clave" class="form-control" placeholder="Ingrese la contraseña" >
-                </div>
-                <!--notificacion de error-->
-                <div id="error" class="d-none text-center mb-2" role="alert" aria-live="polite">
-                </div>
-                <!--Boton de inicio-->
-                <button id="btnLogin" type="submit" class="btn btn-login w-100 mt-2">
-                    <i class="bi bi-door-open-fill"></i>
-                    Ingresar
-                </button>
-                <button id="btnCancelar" type="button" class="btn btn-cancelar w-100 mt-2">
-                    <i class="bi bi-x-circle-fill"></i>
+            <section id="login">
+                <div class="contenido-login">
+                    <div class="login-card">
+                    <!--<div class="Login">-->
+                        <h2 class="hotel-title">
+                        Hotel <span>Playa Blanca</span>
+                        </h2>
+                        <p class="text-center text-muted">
+                        Acceso administrativo
+                        </p>
+                        <form id="formLogin" novalidate>
+                        <!--ingreso de usuario-->
+                            <label for="usuario" class="semibold mt-3">Usuario</label>
+                            <div class="input-group mb-3">
+                                <span class="input-group-text">
+                                <i class="bi bi-person-fill"></i>
+                                </span>
+                                <input type="text" id="usuario" class="form-control" placeholder="Ingrese el usuario" required>
+                            </div>
+                        <!--contraseña-->
+                        <label for="clave" class="fw semibold">Contraseña</label>
+                        <div class="input-group mb-3">
+                            <span class="input-group-text">
+                                <i class="bi bi-lock-fill"></i>
+                            </span>
+                            <input type="password" id="clave" class="form-control" placeholder="Ingrese la contraseña" >
+                        </div>
+                        <!--notificacion de error-->
+                        <div id="error" class="d-none text-center mb-2" role="alert" aria-live="polite">
+                        </div>
+                        <!--Boton de inicio-->
+                        <button id="btnLogin" type="submit" class="btn btn-login w-100 mt-2">
+                        <i class="bi bi-door-open-fill"></i>
+                        Ingresar
+                    </button>
+                    <!--Boton de cancelar-->
+                    <button id="btnCancelar" type="button" class="btn btn-cancelar w-100 mt-2">
+                        <i class="bi bi-x-circle-fill"></i>
                     Cancelar
-            </form>
+                    </button>
+                </form>
+                <!--</div>-->
             </div>
+                </div>
+            </section>
 
             <div class="degradadoImagen">
                 <!--Simplemente una imagen del hotel que va abajo del header con un degradado-->

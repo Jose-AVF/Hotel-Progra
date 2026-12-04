@@ -240,3 +240,51 @@ footer hr {
 #btn-subir:hover {
   background: #9e7935;
 }
+
+/* TARJETA LOGIN */
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    background:#ffffff;
+    padding: 35px 40px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0,0.15);
+    animation: fade 0.7s ease;
+}
+
+.hotel-title {
+    font-weight: 800;
+    font-size: 28px;
+    text-align: center;
+    color: #212529;
+}
+
+.hotel-title span {
+    color: #d4a017;
+}
+
+.contenido-login {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 15px;
+}
+
+#login {
+  display: none;              /* oculto al inicio */
+  position: fixed;            /* por encima de la página */
+  inset: 0;                   /* ocupa toda la pantalla */
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 2000;
+  overflow-y: auto;
+}
+
+#login .contenido-login {
+  min-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
