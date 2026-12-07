@@ -101,6 +101,8 @@ body {
     padding: 20px;
     border-radius: 12px;
     box-shadow: 0 4px 12px #00000018;
+    display: flex;
+    flex-direction: column;
 }
 
 .carrusel h2 {
@@ -177,6 +179,7 @@ body {
     display: flex;
     justify-content: center;
     margin-top: auto;
+    padding: 20px;
 }
 
 /* Estilo para que el enlace parezca un botón interactivo */
