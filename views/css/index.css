@@ -1,9 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Cal+Sans&display=swap');
 
+/* Todo lo que no comente en este documento lo dejo por si lo vaya a necesitar luego y para no arriesgar problemas en el código */
+
+/* Aplica a todo el documento de html */
+* {
+  box-sizing: border-box;
+}
+
 body{
   margin: 0px;
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: hidden; /* Esconde todo lo que salga del eje x */
 }
 
 .alinearDerecha{
@@ -212,3 +219,72 @@ footer hr {
     color: #212529;
     transform: translateY(-3px);
 }
+
+#btn-subir {
+  position: fixed;   /* Se queda fijo en la pantalla */
+  bottom: 25px;
+  right: 25px;
+  width: 50px;
+  height: 50px;
+  border: none;
+  border-radius: 50%;
+  background: #e6a939;
+  color: #fff;
+  font-size: 24px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  z-index: 1000;     /* Por encima del resto del contenido */
+  display: none;     /* Oculto al inicio; jQuery lo muestra */
+}
+
+#btn-subir:hover {
+  background: #9e7935;
+}
+
+/* TARJETA LOGIN */
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    background:#ffffff;
+    padding: 35px 40px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0,0.15);
+    animation: fade 0.7s ease;
+}
+
+.hotel-title {
+    font-weight: 800;
+    font-size: 28px;
+    text-align: center;
+    color: #212529;
+}
+
+.hotel-title span {
+    color: #d4a017;
+}
+
+.contenido-login {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 15px;
+}
+
+#login {
+  display: none;              /* oculto al inicio */
+  position: fixed;            /* por encima de la página */
+  inset: 0;                   /* ocupa toda la pantalla */
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 2000;
+  overflow-y: auto;
+}
+
+#login .contenido-login {
+  min-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+

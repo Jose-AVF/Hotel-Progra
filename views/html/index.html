@@ -5,19 +5,19 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="../css/index.css">
         <link rel="stylesheet" href="../css/global.css">
-        <link rel="icon" type="image/png" href="../img/icono.png">
+        <link rel="icon" type="image/png" href="../img/icono.png"> <!--Icono del hotel para la pestaña del navegador-->
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
-        <title>Hotel Playa Blanca</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+        <title>Hotel Playa Blanca</title> <!--Titulo para la pestaña en el navegador-->
     </head>
     <body>
-
         <header>
             <nav>
+                <!--Links a las otras páginas del sitio web, así como para ir a ciertas secciónes de la página de inicio-->
                 <img src="../img/Logo_Hotel.png" alt="Logo Hotel Playa Blanca" width="300">
                 <div class="links">
-                    <a href="../html/dashboard.html">Login</a>
+                    <a href="#formLogin" id="abrirLogin">Login</a>
                     <a href="../html/habitaciones.html">Habitaciones</a>
                     <a href="../html/form.html">Reservación</a>
                     <a href="#Zonas-Recreativas">Servicios</a>
@@ -26,21 +26,74 @@
             </nav>
         </header>
         <main>
+            <section id="login">
+                <div class="contenido-login">
+                    <div class="login-card">
+                    <!--<div class="Login">-->
+                        <h2 class="hotel-title">
+                        Hotel <span>Playa Blanca</span>
+                        </h2>
+                        <p class="text-center text-muted">
+                        Acceso administrativo
+                        </p>
+                        <form id="formLogin" novalidate>
+                        <!--ingreso de usuario-->
+                            <label for="usuario" class="semibold mt-3">Usuario</label>
+                            <div class="input-group mb-3">
+                                <span class="input-group-text">
+                                <i class="bi bi-person-fill"></i>
+                                </span>
+                                <input type="text" id="usuario" class="form-control" placeholder="Ingrese el usuario" required>
+                            </div>
+                        <!--contraseña-->
+                        <label for="clave" class="fw semibold">Contraseña</label>
+                        <div class="input-group mb-3">
+                            <span class="input-group-text">
+                                <i class="bi bi-lock-fill"></i>
+                            </span>
+                            <input type="password" id="clave" class="form-control" placeholder="Ingrese la contraseña" >
+                        </div>
+                        <!--notificacion de error-->
+                        <div id="error" class="d-none text-center mb-2" role="alert" aria-live="polite">
+                        </div>
+                        <!--Boton de inicio-->
+                        <button id="btnLogin" type="submit" class="btn btn-login w-100 mt-2">
+                        <i class="bi bi-door-open-fill"></i>
+                        Ingresar
+                    </button>
+                    <!--Boton de cancelar-->
+                    <button id="btnCancelar" type="button" class="btn btn-cancelar w-100 mt-2">
+                        <i class="bi bi-x-circle-fill"></i>
+                    Cancelar
+                    </button>
+                </form>
+                <!--</div>-->
+            </div>
+                </div>
+            </section>
+
             <div class="degradadoImagen">
+                <!--Simplemente una imagen del hotel que va abajo del header con un degradado-->
                 <img src="../img/fotos-hotel/Hotel.jpg" alt="Foto Hotel">
             </div>
 
             <section id="hero" class="container-fluid px-4 my-2">
-                <div class="row align-items-start" style="margin-bottom: 50px;">
-                    <div class="col-12 col-md-7 mb-2 mb-md-0">
+                <!--px y my para el espacio entre las orillias de la página y los elementos de la siguiente seccion-->
+                <!--Seccion con parte de la información relevante del hotel, junto a su ubicación-->
+                <div class="row align-items-start" style="margin-bottom: 50px;"> <!--row para dividir las columas en 12 filas, y lo siguiente para alinearlo en la primera columna-->
+                    <div class="col-12 col-md-7 mb-2 mb-md-0"> <!--Esta parte para asegurarse de que el diseño se muestre bien sin importar el tamaño de la pantalla/dispositivo-->
                         <h1 class="display-5 fw-bold mb-3">Hotel Playa Blanca</h1>
-                        <h3 class="h5 fw-semibold mb-3">Una experiencia única rodeada por naturaleza y playa que no te puedes perder</h3>
-                            <p class="lh-base">
+                        <h2 class="h5 fw-semibold mb-3 text-decoration-underline text-primary">Una experiencia única rodeada por naturaleza y playa que no te puedes perder</h2>
+                            <h5><p class="lh-base">
                             Descubre el paraíso en medio de la naturaleza. Nos ubicamos a las orillas de la playa Manuel Antonio,
                             por lo que estamos cerca de una gran cantidad de actividades al aire libre, así como dentro de nuestro hotel.
                             Algunas de las actividades incluyen senderismo, kayak, y snorkel, por lo que vas a poder disfrutar
                             de la fauna y flora local. Vas a poder deleitarte también de nuestra área de piscina, masajes, entre otros.
-                        </p>
+                        </p></h5>
+                        <!--col-12 para asegurarse que incluso en dispositivos pequeños se muestren las 12 columnas
+                            col-md-7 para número de columnas en pantallas medianas y grandes
+                            offset-md-1 para empujar las columnas hacía la derecha dejando espacio vacio a la izquierda
+                        -->
                         <div class="col-12 col-md-7 offset-md-1">
                             <style>
                                 .underline{
@@ -57,6 +110,10 @@
                                 <h3>65 metros sur de restaurante Baldi´s Plus Restaurant</h3>
                         </div>
                     </div>
+                    <!--col-12 para asegurarse que incluso en dispositivos pequeños se muestren las 12 columnas
+                            col-md-7 para número de columnas en pantallas medianas y grandes
+                            offset-md-1 para empujar las columnas hacía la derecha dejando espacio vacio a la izquierda
+                        -->
                     <div class="col-12 col-md-4 offset-md-1">
                         <h2 class="h4 mb-4 fw-bold text-center">Nuestras comodidades</h2>
                         <div class="row row-cols-2 g-4 align-items-center justify-content-center">
@@ -85,8 +142,9 @@
 
             <section id="Zonas-Recreativas">
                 <div class="degradadoColor">
-                <div class="row align-items-center">
-                    <div class="col-md-6">
+                <div class="row align-items-center"> <!--Centramos verticalmente las columnas dentro de las filas-->
+                    <div class="col-md-6"> <!--Hacemos una división de 2 columas de igual tamaño de anchura-->
+                        <!--Clases de bootstrap necesarios para la creación de craouseles, tomando en cuenta tiempo de desplasamiento y tamaño de las imagenes-->
                         <div id="carruselRecreacion" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
                             <div class="carousel-inner">
                                 <div class="carousel-item active">
@@ -104,9 +162,9 @@
                             </div>
                         </div>
                     </div>
-                <div class="col-md-5 offset-md-1">
+                <div class="col-md-5 offset-md-1 fw-semibold"><!-- offset-md-1 para que deje una columna vacía a la izquierda-->
                     <h2>Disfrute de zonas de recreación</h2>
-                    <p>Contamos con espacios recreativos ideales para compartir, entre ellos:</p>
+                    <h5><p>Contamos con espacios recreativos ideales para compartir, entre ellos:</p></h5>
                     <ul>
                         <li>Voleibol de playa</li>
                         <li>Senderos para caminatas</li>
@@ -120,14 +178,14 @@
 
             <section id="comidas">
                 <div class="degradadoColor">
-                    <div class="row align-items-center">
+                    <div class="row align-items-center"> <!--Centramos verticalmente las columnas dentro de las filas-->
                     <div class="col-md-5 offset-md-1" style="padding-right: 100px;">
                         <h2>Comidas deliciosas</h2>
-                        <p>
+                        <h6><p>
                             Ponemos a disposición una amplia selección de platillos que nuestros diversos restaurantes ofrecen. Tenemos opciones
                             para todos los gustos esto gracias a la alta calidad de chefs que disponemos y a la frescura de los ingredientes que
                             utilizamos, directamente de la región.
-                        </p>
+                        </p></h6>
                     </div>
                     <div class="col-md-6">
                         <div id="carruselComidas" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
@@ -160,12 +218,12 @@
                             </div>
                             </div>
                         <div class="col-md-5 offset-md-1" style="padding-right: 50px;">
-                            <h2>Piscina disponible para personas de todos los edades</h2>
-                            <p> 
+                            <h2>Piscina disponible para personas de todas las edades</h2>
+                            <h6><p> 
                                 Nuestra piscina es una de las principales atracciones de nuestro hotel y además es una de las más grandes del área
                                 de Manuel Antonio. Es un buen punto de socialización entre huespedes, así que dese un chapuzón de uno de nuestros
                                 puntos de relajación más importantes y disfrute de un día soleado en la piscina. 
-                            </p>
+                            </p></h6>
                         </div>
                     </div>
                 </div>
@@ -174,12 +232,12 @@
             <section id="spa">
                 <div class="degradadoColor"> 
                     <div class="row align-items-center">
-                        <div class="col-md-5 offset-md-1">
+                        <div class="col-md-5 offset-md-1" style="padding-right: 100px;">
                             <h2>Zona de spa y masajes</h2>
-                            <p> 
+                            <h6><p> 
                                 Incluimos servicios de spa y masajes con personal altamente calificado para brindarle una experiencia de relajación
                                 y bienestar inolvidable. Todo dentro de un entorno sereno y acogedor, pensado para desconectar del estrés diario.
-                            </p> 
+                            </p></h6>
                         </div>
                         <div class="col-md-6">
                             <div id="carruselSpa" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
@@ -195,17 +253,17 @@
                             </div>
                         </div>
             </section>
-
         </main>
         <footer>
             <section id="contact">
-            <div class="container">
+            <div class="container"> <!--Define responsivamente una anchura máxima-->
             <div class="row text-center">
                 <div class="col-md-4 mb-3">
                     <h5>Hotel Paraíso</h5>
                     <p>Tu lugar ideal para descansar y disfrutar.</p>
                 </div>
                 <div class="col-md-4 mb-3">
+                    <!--Iconos traidos de bootstrap-->
                     <h5>Contáctanos</h5>
                     <p><i class="bi bi-telephone-fill"></i> +506 8888-8888</p>
                     <p><i class="bi bi-envelope-fill"></i> contacto@hotelparaiso.com</p>
@@ -231,6 +289,18 @@
             </p>
         </div>
         </footer>
+        <!--Código necesario para crear el bóton para hacer el scroll automatico. Hecho con jquery, documento en la carpeta js, que esta dentro de la carpeta views-->
+        <!-- &uarr; se necesita para el tipo/apariencia que tenga su botón-->
+        <button id="btn-subir" type="button" aria-label="Volver al inicio" title="Volver al inicio">&uarr;</button>
     </body>
+    <!--Todos los scripts de bootstrap, jquery y javascript necesarios para el funcionamiento correcto de la página-->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js"></script>
+    <script src="../js/index.js"></script>
 </html>
+
+<!--Código que dejo acá por si acaso
+
+autocomplete="current-password" required
+
+Fin de código por si acaso-->
