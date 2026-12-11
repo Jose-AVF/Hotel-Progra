@@ -194,8 +194,9 @@ th {
   color: white;
   padding: 30px 0 20px;
   border-top: 3px solid #d4a017; /* rayita dorada arriba */
-  border-radius: 20px;           /* esquinas redondeadas */
-  margin: 0 5cm 30px;            /* 5 cm a cada lado y un espacio abajo para que se vea el fondo */
+  border-radius: 12px;           /* esquinas redondeadas, igual que en habitaciones */
+  overflow: hidden;              /* que nada se salga de las esquinas redondeadas */
+  /* Sin margin a los lados: ocupa todo el ancho, igual que en las demás páginas */
 }
 
 /* Las columnas, el centrado y los espacios ya los hace Bootstrap en el HTML */
@@ -228,19 +229,14 @@ th {
   color: white;
   border-radius: 50%;       /* 50% = círculo */
   text-decoration: none;    /* le quito la rayita de link */
+  transition: 0.3s;         /* el cambio de color al pasar el mouse es suave */
 }
 
-/* Cuando paso el mouse se pone blanca (:hover es una pseudo-clase) */
+/* Cuando paso el mouse se pone blanca y sube un poquito (:hover es una pseudo-clase) */
 .redes a:hover {
   background-color: white;
   color: #212529;
-}
-
-/* En pantallas más pequeñas 5 cm es demasiado, así que dejo un margen chiquito */
-@media (max-width: 991px) {
-  .footer-hotel {
-    margin: 0 15px 15px;
-  }
+  transform: translateY(-3px);
 }
 
 /* ===== CELULAR ===== */
