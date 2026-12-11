@@ -161,19 +161,16 @@
                                         3 Huespedes
                                     </option>
 
-                                    <option value="4">
+                                    <option value="3">
                                         4 Huespedes
                                     </option>
 
-                                    <option value="5">
-                                        5 Huespedes
-                                    </option>
                                 </select>
                                 
                             </div>
 
                             <!-- Tipo habitacion -->
-                            <div class="campo">
+                            <div class="campo" hidden >
                                 <label for="tipoHabitacion">
                                     Tipo de habitacion:
                                 </label>
@@ -259,7 +256,7 @@
                                 </p>
 
                                 <p>
-                                    <strong>Tipo de Habitacion</strong>
+                                    <strong>Habitacion Seleccionada:</strong>
                                     <span id="datosHabitacion"></span>
                                 </p>
                             </div>
@@ -275,7 +272,7 @@
                                 Siguiente
                             </button>
 
-                            <button type="submit" id="botonConfirmar" hidden>
+                            <button type="button" id="botonConfirmar" onclick="confirmarReserva()" hidden>
                                 Confirmar Reserva
                             </button>
                         </div>
@@ -309,6 +306,56 @@
                                         
 
                                         <div class="col-1 col-md-2"></div> <!-- Agrega espacio de 1 y 2 a la derecha(posicionado por row) -->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="ventanaE" hidden>
+                            
+                            <div class="capaConfirmacion">
+
+                                <div class="container">
+                                    
+                                    <div class="row">
+
+                                        <div class="col-1 col-md-2"></div> <!-- Agrega espacio de 1 y 2 a la izquierda(posicionado por row) -->
+                                        
+                                        <div class="col-10 col-md-8">
+                                            <div class="ventanaConfirmacion text-center">
+                                                <p id="mensajeE">
+                                                    Error: No pueden haber campos vacios
+                                                </p>
+
+                                                <button type="button" id="cerrarE" onclick="ocultarE()">
+                                                    ¡Entendido!
+                                                </button>
+                        
+                                            </div>
+                                        </div>
+                                        
+
+                                        <div class="col-1 col-md-2"></div> <!-- Agrega espacio de 1 y 2 a la derecha(posicionado por row) -->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="ventanaDeGracias" hidden>
+                            <div class="capaConfirmacion">
+                                <div class="container">
+                                    <div class="row justify-content-center">
+                                        <div class="col-12">
+                                            <div class="ventanaConfirmacion text-center" id="contenidoFinal">
+                                                <h2 class="fw-bold">
+                                                    ¡Gracias por su reserva!
+                                                </h2>
+                        
+                                                <button type="button" onclick="regresarInicio()">
+                                                    Volver al inicio
+                                                </button>
+                                            </div>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
